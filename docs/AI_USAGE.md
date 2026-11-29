@@ -1,44 +1,9 @@
-\# AI Usage Disclosure
+# AI Usage Notes
 
+**Tool used:** ChatGPT (OpenAI)
 
+I used ChatGPT to help organize the project, outline the documentation, and work through Git setup. The structure helped me turn our ideas into a plan for running the benchmarks, saving the data, and presenting the results.
 
-\*\*AI Tool:\*\* ChatGPT (OpenAI)
+I  used ChatGPT as a second set of eyes on the results. It helped me check whether the timing trends were plausible, connect them to what we learned about Zen 3, and identify which explanations would need more measurements. The results came from the runs I collected on the AMD EPYC 7V13 system.
 
-
-
-ChatGPT was used for project planning suggestions, repository organization, document formatting, project description suggestions, and basic Git setup guidance. All technical development, experimental testing, data analysis, and conclusions are the responsibility of the team.
-
-
-
-\## Technical Work
-
-
-
-The team is responsible for:
-
-
-
-\- Developing and understanding the C/C++ benchmarks.
-
-\- Running experiments on the AMD EPYC 7V13 system.
-
-\- Collecting authentic hardware performance measurements.
-
-\- Implementing Python data-processing and visualization scripts.
-
-\- Interpreting experimental findings and drawing conclusions.
-
-\- Preparing and defending the technical content of the final report.
-
-
-
-\## Ongoing Documentation
-
-
-
-This disclosure will be updated to describe additional AI assistance during the project.
-
-
-
-\*\*Last updated:\*\* October 25, 2026 8:09 PM
-
+**Last updated:** November 29, 2026
