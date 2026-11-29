@@ -1,0 +1,140 @@
+
+Run: 1
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 283959
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1194784
+Sum: 500000500000
+
+Run: 2
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 285938
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1196743
+Sum: 500000500000
+
+Run: 3
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 281838
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1195163
+Sum: 500000500000
+
+Run: 4
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 282618
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1185214
+Sum: 500000500000
+
+Run: 5
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 282968
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1196803
+Sum: 500000500000
+
+Run: 6
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 278269
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1180254
+Sum: 500000500000
+
+Run: 7
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 302448
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1195174
+Sum: 500000500000
+
+Run: 8
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 285608
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1172254
+Sum: 500000500000
+
+Run: 9
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 289348
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1198463
+Sum: 500000500000
+
+Run: 10
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 281878
+Sum: 500000500000
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 1171303
+Sum: 500000500000

@@ -1,0 +1,558 @@
+
+Working set: 16 KiB
+Run: 1
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13534460
+Time per step (ns): 1.35345
+Final index: 846
+Run: 2
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13533260
+Time per step (ns): 1.35333
+Final index: 846
+Run: 3
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13535690
+Time per step (ns): 1.35357
+Final index: 846
+Run: 4
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13536930
+Time per step (ns): 1.35369
+Final index: 846
+Run: 5
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13528830
+Time per step (ns): 1.35288
+Final index: 846
+Run: 6
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13543531
+Time per step (ns): 1.35435
+Final index: 846
+Run: 7
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13551560
+Time per step (ns): 1.35516
+Final index: 846
+Run: 8
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13543650
+Time per step (ns): 1.35437
+Final index: 846
+Run: 9
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13540710
+Time per step (ns): 1.35407
+Final index: 846
+Run: 10
+Working-set bytes: 16384
+Operations: 10000000
+Time (ns): 13536470
+Time per step (ns): 1.35365
+Final index: 846
+
+Working set: 32 KiB
+Run: 1
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13818379
+Time per step (ns): 1.38184
+Final index: 1860
+Run: 2
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13827999
+Time per step (ns): 1.3828
+Final index: 1860
+Run: 3
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13832018
+Time per step (ns): 1.3832
+Final index: 1860
+Run: 4
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13826989
+Time per step (ns): 1.3827
+Final index: 1860
+Run: 5
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13827630
+Time per step (ns): 1.38276
+Final index: 1860
+Run: 6
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13975207
+Time per step (ns): 1.39752
+Final index: 1860
+Run: 7
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13833669
+Time per step (ns): 1.38337
+Final index: 1860
+Run: 8
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13824949
+Time per step (ns): 1.38249
+Final index: 1860
+Run: 9
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 14047147
+Time per step (ns): 1.40471
+Final index: 1860
+Run: 10
+Working-set bytes: 32768
+Operations: 10000000
+Time (ns): 13828779
+Time per step (ns): 1.38288
+Final index: 1860
+
+Working set: 64 KiB
+Run: 1
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24849260
+Time per step (ns): 2.48493
+Final index: 821
+Run: 2
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24845180
+Time per step (ns): 2.48452
+Final index: 821
+Run: 3
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24841229
+Time per step (ns): 2.48412
+Final index: 821
+Run: 4
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24845690
+Time per step (ns): 2.48457
+Final index: 821
+Run: 5
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24851010
+Time per step (ns): 2.4851
+Final index: 821
+Run: 6
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24845250
+Time per step (ns): 2.48453
+Final index: 821
+Run: 7
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24844580
+Time per step (ns): 2.48446
+Final index: 821
+Run: 8
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24849690
+Time per step (ns): 2.48497
+Final index: 821
+Run: 9
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24843170
+Time per step (ns): 2.48432
+Final index: 821
+Run: 10
+Working-set bytes: 65536
+Operations: 10000000
+Time (ns): 24844680
+Time per step (ns): 2.48447
+Final index: 821
+
+Working set: 256 KiB
+Run: 1
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32844124
+Time per step (ns): 3.28441
+Final index: 19883
+Run: 2
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32818314
+Time per step (ns): 3.28183
+Final index: 19883
+Run: 3
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32817885
+Time per step (ns): 3.28179
+Final index: 19883
+Run: 4
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32829875
+Time per step (ns): 3.28299
+Final index: 19883
+Run: 5
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32820884
+Time per step (ns): 3.28209
+Final index: 19883
+Run: 6
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32843545
+Time per step (ns): 3.28435
+Final index: 19883
+Run: 7
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32898805
+Time per step (ns): 3.28988
+Final index: 19883
+Run: 8
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32841795
+Time per step (ns): 3.28418
+Final index: 19883
+Run: 9
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32839075
+Time per step (ns): 3.28391
+Final index: 19883
+Run: 10
+Working-set bytes: 262144
+Operations: 10000000
+Time (ns): 32837434
+Time per step (ns): 3.28374
+Final index: 19883
+
+Working set: 512 KiB
+Run: 1
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 58340982
+Time per step (ns): 5.8341
+Final index: 127297
+Run: 2
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 57577374
+Time per step (ns): 5.75774
+Final index: 127297
+Run: 3
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 57637695
+Time per step (ns): 5.76377
+Final index: 127297
+Run: 4
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56791568
+Time per step (ns): 5.67916
+Final index: 127297
+Run: 5
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56763799
+Time per step (ns): 5.67638
+Final index: 127297
+Run: 6
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56693798
+Time per step (ns): 5.66938
+Final index: 127297
+Run: 7
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56731308
+Time per step (ns): 5.67313
+Final index: 127297
+Run: 8
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56073122
+Time per step (ns): 5.60731
+Final index: 127297
+Run: 9
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 56788588
+Time per step (ns): 5.67886
+Final index: 127297
+Run: 10
+Working-set bytes: 524288
+Operations: 10000000
+Time (ns): 58754529
+Time per step (ns): 5.87545
+Final index: 127297
+
+Working set: 1024 KiB
+Run: 1
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99111770
+Time per step (ns): 9.91118
+Final index: 167843
+Run: 2
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99084350
+Time per step (ns): 9.90844
+Final index: 167843
+Run: 3
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99155780
+Time per step (ns): 9.91558
+Final index: 167843
+Run: 4
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99235829
+Time per step (ns): 9.92358
+Final index: 167843
+Run: 5
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99124340
+Time per step (ns): 9.91243
+Final index: 167843
+Run: 6
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99264219
+Time per step (ns): 9.92642
+Final index: 167843
+Run: 7
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99134601
+Time per step (ns): 9.91346
+Final index: 167843
+Run: 8
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99174320
+Time per step (ns): 9.91743
+Final index: 167843
+Run: 9
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99423569
+Time per step (ns): 9.94236
+Final index: 167843
+Run: 10
+Working-set bytes: 1048576
+Operations: 10000000
+Time (ns): 99092790
+Time per step (ns): 9.90928
+Final index: 167843
+
+Working set: 16384 KiB
+Run: 1
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180699938
+Time per step (ns): 18.07
+Final index: 1874820
+Run: 2
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180050861
+Time per step (ns): 18.0051
+Final index: 1874820
+Run: 3
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180670438
+Time per step (ns): 18.067
+Final index: 1874820
+Run: 4
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180509769
+Time per step (ns): 18.051
+Final index: 1874820
+Run: 5
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 181256045
+Time per step (ns): 18.1256
+Final index: 1874820
+Run: 6
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 181793313
+Time per step (ns): 18.1793
+Final index: 1874820
+Run: 7
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180583017
+Time per step (ns): 18.0583
+Final index: 1874820
+Run: 8
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180866167
+Time per step (ns): 18.0866
+Final index: 1874820
+Run: 9
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180404668
+Time per step (ns): 18.0405
+Final index: 1874820
+Run: 10
+Working-set bytes: 16777216
+Operations: 10000000
+Time (ns): 180801037
+Time per step (ns): 18.0801
+Final index: 1874820
+
+Working set: 32768 KiB
+Run: 1
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 314044265
+Time per step (ns): 31.4044
+Final index: 1874820
+Run: 2
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 314773691
+Time per step (ns): 31.4774
+Final index: 1874820
+Run: 3
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 310284581
+Time per step (ns): 31.0285
+Final index: 1874820
+Run: 4
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 311009207
+Time per step (ns): 31.1009
+Final index: 1874820
+Run: 5
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 315599727
+Time per step (ns): 31.56
+Final index: 1874820
+Run: 6
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 314718501
+Time per step (ns): 31.4719
+Final index: 1874820
+Run: 7
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 311168597
+Time per step (ns): 31.1169
+Final index: 1874820
+Run: 8
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 314900429
+Time per step (ns): 31.49
+Final index: 1874820
+Run: 9
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 316030373
+Time per step (ns): 31.603
+Final index: 1874820
+Run: 10
+Working-set bytes: 33554432
+Operations: 10000000
+Time (ns): 313410215
+Time per step (ns): 31.341
+Final index: 1874820
+
+Working set: 65536 KiB
+Run: 1
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 660250020
+Time per step (ns): 66.025
+Final index: 1518873
+Run: 2
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 650518112
+Time per step (ns): 65.0518
+Final index: 1518873
+Run: 3
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 657072321
+Time per step (ns): 65.7072
+Final index: 1518873
+Run: 4
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 661839070
+Time per step (ns): 66.1839
+Final index: 1518873
+Run: 5
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 657300408
+Time per step (ns): 65.73
+Final index: 1518873
+Run: 6
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 658236554
+Time per step (ns): 65.8237
+Final index: 1518873
+Run: 7
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 645078121
+Time per step (ns): 64.5078
+Final index: 1518873
+Run: 8
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 654568847
+Time per step (ns): 65.4569
+Final index: 1518873
+Run: 9
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 654576537
+Time per step (ns): 65.4577
+Final index: 1518873
+Run: 10
+Working-set bytes: 67108864
+Operations: 10000000
+Time (ns): 643807424
+Time per step (ns): 64.3807
+Final index: 1518873
