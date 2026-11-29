@@ -1,0 +1,6 @@
+# started on Sun Nov 29 17:48:19 2026
+
+54059511,,cycles,14619700,100.00,,
+43912942,,instructions,14619700,100.00,0.81,insn per cycle
+425682,,cache-references,14619700,100.00,,
+51189,,cache-misses,14619700,100.00,12.025,of all cache refs

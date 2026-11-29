@@ -1,0 +1,12 @@
+2026-11-29T17:48:18-06:00
+brooks.cs.txstate.edu
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+perf version 5.15.216
+Compiler flags: -O3 -std=c++17 -Wall -Wextra
+CPU: 0
+Events: cycles,instructions,cache-references,cache-misses
+708284149fe6f1b6e4a51a6d4fa462ae2f69b1e4

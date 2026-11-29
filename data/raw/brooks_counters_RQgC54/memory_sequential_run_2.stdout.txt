@@ -1,0 +1,6 @@
+Access pattern: sequential
+Data bytes: 4000000
+Index bytes: 4000000
+Operations: 1000000
+Time (ns): 295078
+Sum: 500000500000
