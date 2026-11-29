@@ -8,7 +8,7 @@
 
 ## My role
 
-I verified the Brooks hardware, ran the cache-capacity and memory-access experiments, and prepared the timing data and figures. I also ran a backup multicore experiment so the team would have measured results available while Quintin finished his part. In the report, I want to explain where performance changed and what evidence supports each interpretation.
+I verified the Brooks hardware, ran the cache-capacity and memory-access experiments, and prepared the timing data and figures. In the report, I want to explain where performance changed and what evidence supports each interpretation.
 
 ## 1. Hardware and test environment
 
