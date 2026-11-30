@@ -1,11 +1,3 @@
-# plot_multicore.py
-# makes the 3 Experiment C figures from data/processed/multicore_all.csv
-#
-#   fig1_compute_vs_memory.png  - speedup, compute vs memory (close pinning)
-#   fig2_placement.png          - close vs spread: compute efficiency + memory bandwidth
-#   fig3_false_sharing.png      - false sharing vs padded counters
-#
-# run from repo root: python3 analysis/plot_multicore.py
 
 from pathlib import Path
 
