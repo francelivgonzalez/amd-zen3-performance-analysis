@@ -1,0 +1,9 @@
+Access pattern: random
+Data bytes: 4000000
+Index bytes: 4000000
+Repetitions: 100
+Operations: 100000000
+Time (ns): 77818774
+Time per access (ns): 0.778188
+Warmup sum: 500000500000
+Sum: 50000050000000

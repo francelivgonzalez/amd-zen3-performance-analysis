@@ -1,0 +1,6 @@
+Working-set bytes: 655360
+Array elements: 163840
+Operations: 10000000
+Time (ns): 86089616
+Time per step (ns): 8.60896
+Final index: 97403
